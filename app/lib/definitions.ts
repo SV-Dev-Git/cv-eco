@@ -1,10 +1,12 @@
+import type { StaticImageData } from 'next/image';
+
 export type Profile = {
   name: string;
   title: string;
   location: string;
   email: string;
   phone: string;
-  photo: string;
+  photo: StaticImageData;
   about: string;
   mobility: string[];
 };

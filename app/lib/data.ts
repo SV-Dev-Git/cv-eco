@@ -7,6 +7,7 @@ import type {
   Project,
   SkillGroup,
 } from '@/app/lib/definitions';
+import photo from '@/public/photo-cv.jpg';
 
 export const profile: Profile = {
   name: 'Simon Szczesny',
@@ -14,7 +15,7 @@ export const profile: Profile = {
   location: 'Douai, Hauts-de-France',
   email: 'szczesnysim@gmail.com',
   phone: '06 11 07 79 77',
-  photo: '/photo-cv.jpg',
+  photo,
   about:
     "Étudiant en dernière année de BUT Informatique, intéressé par le développement web et le numérique.",
   mobility: ['Permis B - véhiculé', 'Mobile sur les Hauts-de-France'],

@@ -13,7 +13,7 @@ pnpm build    # export statique dans out/
 ### Mise en ligne
 
 À chaque `git push` sur `main`, GitHub Actions (`.github/workflows/deploy.yml`) construit le site et le publie sur GitHub Pages.
-Le dépôt doit s'appeler `<pseudo>.github.io`, avec **Settings → Pages → Source** réglé sur **GitHub Actions**.
+Dans le dépôt, **Settings → Pages → Source** doit être réglé sur **GitHub Actions**. Si le dépôt change de nom, adapter `basePath` dans `next.config.ts`.
 
 ### Structure
 
@@ -32,7 +32,7 @@ public/             # fichiers statiques (images…)
 ```
 
 Pour modifier le contenu du CV : `app/lib/data.ts`.
-Pour changer la photo : remplacer `public/photo-cv.jpg` (ou déposer une autre image et mettre à jour `photo` dans `data.ts`).
+Pour changer la photo : remplacer `public/photo-cv.jpg` (ou déposer une autre image et mettre à jour l'import `photo` dans `data.ts`).
 
 ### Pourquoi ce site est éco-responsable
 
